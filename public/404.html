@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 – Page Not Found | Shaikh Salman Razmi</title>
+    <meta name="description" content="The page you were looking for could not be found." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#05080f" />
+    <link rel="icon" type="image/png" sizes="64x64" href="./assets/img/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 2rem 1.25rem;
+        background: radial-gradient(900px 520px at 78% 10%, rgba(34, 211, 238, 0.12), transparent 62%), #05080f;
+        color: #eaf2fb;
+        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        text-align: center;
+      }
+      .code {
+        font-family: 'Sora', system-ui, sans-serif;
+        font-weight: 700;
+        font-size: clamp(4.5rem, 20vw, 8.5rem);
+        line-height: 1;
+        letter-spacing: -0.05em;
+        background: linear-gradient(120deg, #a8f7ff 0%, #22d3ee 42%, #3b82f6 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      h1 { font-family: 'Sora', system-ui, sans-serif; font-size: clamp(1.4rem, 4vw, 2rem); margin: 0.75rem 0; }
+      p { color: #8ba1bd; max-width: 42ch; margin: 0 auto 1.75rem; line-height: 1.6; }
+      .actions { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        padding: 0.78rem 1.5rem; border-radius: 999px; font-weight: 600; font-size: 0.95rem;
+        text-decoration: none; transition: transform 0.2s ease;
+      }
+      .btn:hover { transform: translateY(-2px); }
+      .btn-primary { background: linear-gradient(120deg, #a8f7ff 0%, #22d3ee 42%, #3b82f6 100%); color: #04121f; }
+      .btn-ghost { border: 1px solid rgba(140, 185, 255, 0.2); color: #eaf2fb; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a href="./" aria-label="Shaikh Salman Razmi — Home" style="display:inline-block;margin-bottom:1.25rem">
+        <img src="./assets/img/logo.png" alt="SR Logo" width="74" height="60" style="height:56px;width:auto;margin-inline:auto" />
+      </a>
+      <p class="code" aria-hidden="true">404</p>
+      <h1>This page took an ad break.</h1>
+      <p>The link may be broken or the page may have moved. Let’s get you back on track.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./">Back to Home</a>
+        <a class="btn btn-ghost" href="./#/contact">Contact Me</a>
+      </div>
+    </main>
+  </body>
+</html>
